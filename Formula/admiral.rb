@@ -1,8 +1,8 @@
 class Admiral < Formula
   desc "Visual dashboard that launches coding-agent sessions and lets you watch them"
   homepage "https://github.com/jbuffin/admiral"
-  url "https://github.com/jbuffin/admiral/releases/download/v1.4.0/admiral-1.4.0-darwin-arm64.tar.gz"
-  sha256 "44f868f9ed1e086898c93ebaa671934b63c2af7b76b86c95d894ea466d6e577e"
+  url "https://github.com/jbuffin/admiral/releases/download/v1.4.1/admiral-1.4.1-darwin-arm64.tar.gz"
+  sha256 "a8aa8ca7a30e76beb789c73bfef3561c983c00c4f37bfed5a3424012d1d73429"
   license "MIT"
 
   depends_on arch: :arm64
