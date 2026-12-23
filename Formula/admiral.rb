@@ -10,8 +10,8 @@ class Admiral < Formula
     depends_on :macos
 
     on_arm do
-      url "https://github.com/jbuffin/admiral/releases/download/v2.13.0/admiral-2.13.0-darwin-arm64.tar.gz"
-      sha256 "77bd0cefefd959e026a5ab991dccf5514e6f2fda951ecd0c8c87bde4b526873b"
+      url "https://github.com/jbuffin/admiral/releases/download/v2.14.0/admiral-2.14.0-darwin-arm64.tar.gz"
+      sha256 "20c82a9ee812c1400b12682fd2f5929bce4b53accb77259fc2d04adb2056672a"
     end
   end
 
@@ -19,12 +19,12 @@ class Admiral < Formula
     depends_on "python@3"
 
     on_intel do
-      url "https://github.com/jbuffin/admiral/releases/download/v2.13.0/admiral-2.13.0-linux-amd64.tar.gz"
-      sha256 "96dd9195195848b03de5f8bf21b027244f7a34010642079cfeda8f60c0ee1b36"
+      url "https://github.com/jbuffin/admiral/releases/download/v2.14.0/admiral-2.14.0-linux-amd64.tar.gz"
+      sha256 "8740bbcdfbcbf9eb5a60120a0de2c64f5df11820be200e703b829f4a79f7cd08"
     end
     on_arm do
-      url "https://github.com/jbuffin/admiral/releases/download/v2.13.0/admiral-2.13.0-linux-arm64.tar.gz"
-      sha256 "075ca0746de3f69a86e48231d9945c4c91aeb90947afee2fd6ee62b6735020a6"
+      url "https://github.com/jbuffin/admiral/releases/download/v2.14.0/admiral-2.14.0-linux-arm64.tar.gz"
+      sha256 "13e07b95d34cad628d7c0ed1bbcba7979361450bfe858cc4b44c032b99971c17"
     end
   end
 
